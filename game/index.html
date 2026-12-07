@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tiny Pitch 5v5 — a tiny arcade soccer game: pass, shoot, keep the crowd happy, and finish the 3-minute match.">
+<title>Tiny Pitch 5v5 — arcade soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1f14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    image-rendering: auto;
+    background: #2f9e5f;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/pitch.js"></script>
+<script src="src/ball.js"></script>
+<script src="src/players.js"></script>
+<script src="src/match.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
